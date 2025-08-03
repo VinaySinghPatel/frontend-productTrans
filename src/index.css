@@ -11,3 +11,223 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+/* Custom gradient classes */
+.bg-gradient-primary {
+  background: linear-gradient(135deg, #1DB954 0%, #1ed760 100%);
+}
+
+.bg-gradient-dark {
+  background: linear-gradient(135deg, #121212 0%, #282828 100%);
+}
+
+.bg-gradient-success {
+  background: linear-gradient(135deg, #1DB954 0%, #1ed760 100%);
+}
+
+.bg-gradient-warning {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.bg-gradient-light {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+/* Spotify-inspired dark theme */
+.bg-spotify-dark {
+  background: #121212;
+}
+
+.bg-spotify-card {
+  background: #282828;
+}
+
+.bg-spotify-card-hover {
+  background: #3e3e3e;
+}
+
+.text-spotify-white {
+  color: #ffffff !important;
+}
+
+.text-spotify-gray {
+  color: #b3b3b3 !important;
+}
+
+.text-spotify-green {
+  color: #1DB954 !important;
+}
+
+/* Enhanced card styling */
+.card {
+  transition: all 0.3s ease;
+  border: none;
+  color: #000000;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Ensure all text is black for visibility */
+.card-title,
+.card-text,
+.form-label,
+.navbar-brand,
+.nav-link,
+.dropdown-item,
+.btn,
+h1, h2, h3, h4, h5, h6,
+p, span, label {
+  color: #000000 !important;
+}
+
+/* Exception for specific elements that need white text */
+.navbar-dark .navbar-brand,
+.navbar-dark .nav-link,
+.navbar-dark .dropdown-item,
+.navbar-dark .dropdown-toggle {
+  color: #ffffff !important;
+}
+
+.btn-outline-light {
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.btn-outline-light:hover {
+  color: #000000 !important;
+  background-color: #ffffff !important;
+}
+
+/* Ensure navbar text is always visible */
+.navbar-dark .navbar-nav .nav-link,
+.navbar-dark .navbar-brand,
+.navbar-dark .dropdown-menu .dropdown-item {
+  color: #ffffff !important;
+}
+
+.navbar-dark .dropdown-menu {
+  background-color: #282828 !important;
+  border: 1px solid #404040 !important;
+}
+
+.navbar-dark .dropdown-item:hover {
+  background-color: #404040 !important;
+  color: #ffffff !important;
+}
+
+/* Enhanced button styling */
+.btn {
+  border-radius: 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Enhanced navbar styling */
+.navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(44, 62, 80, 0.95) !important;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Enhanced form styling */
+.form-control {
+  border-radius: 10px;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+/* Enhanced progress bar */
+.progress {
+  border-radius: 10px;
+  height: 10px !important;
+}
+
+.progress-bar {
+  border-radius: 10px;
+}
+
+/* Enhanced dropdown styling */
+.dropdown-menu {
+  border-radius: 15px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.dropdown-item {
+  border-radius: 10px;
+  margin: 2px 8px;
+  transition: all 0.3s ease;
+}
+
+.dropdown-item:hover {
+  background-color: #f8f9fa;
+  transform: translateX(5px);
+}
+
+/* Enhanced spinner styling */
+.spinner-border {
+  width: 3rem;
+  height: 3rem;
+}
+
+/* Enhanced alert styling */
+.alert {
+  border-radius: 15px;
+  border: none;
+}
+
+/* Enhanced badge styling */
+.badge {
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Enhanced text styling */
+.text-gradient {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Enhanced shadow utilities */
+.shadow-custom {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.shadow-custom-lg {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
